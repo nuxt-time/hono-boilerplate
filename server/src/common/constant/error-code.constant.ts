@@ -1,0 +1,11 @@
+export const ErrorCode = {
+	OK: "OK",
+	CREATED: "CREATED",
+	BAD_REQUEST: "BAD REQUEST",
+	UNAUTHORIZED: "UNAUTHORIZED",
+	FORBIDDEN: "FORBIDDEN",
+	NOT_FOUND: "NOT FOUND",
+	INTERNAL_SERVER_ERROR: "INTERNAL SERVER ERROR",
+} as const;
+
+export type ErrorCode = (typeof ErrorCode)[keyof typeof ErrorCode];
